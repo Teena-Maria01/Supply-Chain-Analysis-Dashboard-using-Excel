@@ -1,0 +1,5 @@
+Delivery_Mode,Avg_Cost_Per_Shipment_AUD,Avg_Delivery_Time_Days
+Road,1200,4
+Rail,900,5
+Air,2500,2
+Sea,1800,8

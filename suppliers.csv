@@ -1,0 +1,9 @@
+Supplier_ID,Supplier_Name,State,On_Time_Rate,Avg_Lead_Time_Days,Cost_Per_Unit_AUD
+SUP001,AusElectro Pty Ltd,SA,0.93,9,40
+SUP002,FreshGoods Australia,QLD,0.97,4,250
+SUP003,BuildMart Supplies,NSW,0.96,4,480
+SUP004,RetailSource Co,WA,0.96,12,45
+SUP005,National FMCG Group,NSW,0.88,4,45
+SUP006,Pacific Components,NSW,0.97,10,250
+SUP007,Southern Wholesale,NSW,0.89,9,12
+SUP008,Outback Industrial Supply,VIC,0.95,5,250

@@ -1,0 +1,6 @@
+Warehouse_ID,Warehouse_Name,City,Capacity_Pallets,Operating_Cost_Per_Month_AUD
+WH01,Sydney WH,Sydney,5200,90000
+WH02,Melbourne WH,Melbourne,4700,82000
+WH03,Brisbane WH,Brisbane,4200,74000
+WH04,Perth WH,Perth,3600,68000
+WH05,Adelaide WH,Adelaide,3200,62000
